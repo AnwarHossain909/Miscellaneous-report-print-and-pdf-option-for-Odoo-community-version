@@ -1,0 +1,11 @@
+<!-- <odoo>
+    <template id="fix_report_invoice_document_preview"
+              inherit_id="account.report_invoice_document_preview">
+
+        <xpath expr="//t[@t-set='tax_totals']" position="replace">
+            <t t-set="tax_totals"
+               t-value="o.tax_totals if isinstance(o.tax_totals, dict) else {}"/>
+        </xpath>
+
+    </template>
+</odoo> -->

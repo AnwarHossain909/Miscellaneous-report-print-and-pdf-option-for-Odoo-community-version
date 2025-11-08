@@ -1,0 +1,16 @@
+<odoo>
+  <record id="view_account_move_form_inherit_misc_pdf_button" model="ir.ui.view">
+    <field name="name">account.move.form.inherit.misc.pdf.button</field>
+    <field name="model">account.move</field>
+    <field name="inherit_id" ref="account.view_move_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//header" position="inside">
+        <button name="action_print_misc_report"
+                type="object"
+                string="Print PDF"
+                class="btn-primary"
+                invisible="not is_misc_journal"/>
+      </xpath>
+    </field>
+  </record>
+</odoo>
